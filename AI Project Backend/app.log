@@ -1,0 +1,4 @@
+2025-12-23 14:43:14,201 - __main__ - ERROR - Download/play error: No such file or directory: 'C:\Users\ZAINTA~1\AppData\Local\Temp\tmpf0w7b1gn.mp3'.
+2025-12-23 14:43:36,464 - __main__ - ERROR - Download/play error: No such file or directory: 'C:\Users\ZAINTA~1\AppData\Local\Temp\tmpyzdeb60n.mp3'.
+2025-12-23 14:44:47,421 - __main__ - INFO - Cleaned up temp file: C:\Users\ZAINTA~1\AppData\Local\Temp\tmpf0w7b1gn.mp3
+2025-12-23 14:44:47,422 - __main__ - INFO - Cleaned up temp file: C:\Users\ZAINTA~1\AppData\Local\Temp\tmpyzdeb60n.mp3
